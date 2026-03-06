@@ -1,0 +1,94 @@
+.filters {
+  background: var(--white);
+  padding: 24px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 70px;
+  z-index: 100;
+}
+
+.filterRow {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.filterRow select,
+.filterRow input {
+  padding: 10px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--dark-gray);
+  background: var(--white);
+  transition: var(--transition);
+  min-width: 170px;
+  font-family: var(--font);
+}
+
+.filterRow select:focus,
+.filterRow input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(200, 16, 46, 0.1);
+}
+
+.searchInput {
+  min-width: 260px !important;
+}
+
+.rosterSection {
+  padding: 48px 0 64px;
+}
+
+.classGroup {
+  margin-bottom: 48px;
+}
+
+.classHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid var(--accent);
+}
+
+.classHeader h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--primary);
+  text-transform: uppercase;
+}
+
+.playerCount {
+  background: var(--accent);
+  color: var(--white);
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.playerGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--mid-gray);
+}
+
+.empty h2 { margin-bottom: 8px; }
+
+@media (max-width: 768px) {
+  .playerGrid { grid-template-columns: 1fr; }
+  .filterRow { flex-direction: column; align-items: stretch; }
+  .filterRow select, .filterRow input { min-width: 100% !important; }
+}
